@@ -1,0 +1,109 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;400;700&family=Roboto+Mono:wght@400;700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: pink;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.heading h1 {
+    font-weight: 400;
+    font-size: 40px;
+    color: cadetblue;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.ta-wrapper {
+    background-color: rgba(255, 255, 255, 0.2); /* clearer background */
+    color: white;
+    padding: 20px;
+    border: 4px solid white;
+    min-height: 300px;
+}
+
+.input-wrapper {
+    margin-bottom: 20px;
+}
+
+#todoinput {
+    outline: none;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 10px;
+    width: 500px;
+    color: black;
+}
+
+.input-wrapper button {
+    background-color: cadetblue;
+    color: bisque;
+    border: 2px solid cadetblue;
+    padding: 5px 10px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.todoitem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid white;
+}
+
+.todoitem input {
+    background-color: transparent;
+    outline: none;
+    color:black;
+    border: 2px solid white;
+    padding: 6px;
+    width: 100%;
+}
+
+.todolist {
+    margin-top: 20px;
+}
+
+.todoitem i {
+  background-color: transparent;
+  border: 1px solid white;
+  padding: 10px;
+  margin-left: 8px;
+  cursor: pointer;
+  color: cadetblue; /* <-- CHANGE THIS from crimson to white for visibility */
+  font-size: 20px; /* <-- Make icons larger */
+  transition: 0.3s ease;
+}
+
+.todoitem i:hover {
+  background-color: white;
+  color: cadetblue; /* <-- Adds a nice hover effect */
+  border-radius: 5px;
+}
+
+.done {
+    color:white;
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.fa-x {
+    padding: 6px 8px;
+}
